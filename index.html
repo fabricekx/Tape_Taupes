@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tape-taupe</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="jeu.js"></script>
+</head>
+<body>
+    <main class="page">
+        <header class="entete">
+            <h1>Tape-taupe</h1>
+            <p>Touche les taupes et les étoiles. Évite les bombes !</p>
+        </header>
+
+        <div class="jeu">
+            <section class="terrain" aria-label="Terrain de jeu">
+                <div class="indicateurs">
+                    <p class="indicateur">
+                        <span class="indicateur-nom">Score</span>
+                        <strong id="score">0</strong>
+                    </p>
+                    <p class="indicateur">
+                        <span class="indicateur-nom">Temps restant</span>
+                        <strong><span id="temps">30</span> <small>s</small></strong>
+                    </p>
+                </div>
+                <div id="plateau" class="plateau" role="group" aria-label="Les neuf cases"></div>
+            </section>
+
+            <aside class="panneau" aria-label="Commandes et légende">
+                <button id="demarrer" class="commande" type="button">Démarrer</button>
+                <p id="resultat" class="resultat" role="status"></p>
+
+                <section class="legende" aria-labelledby="titre-legende">
+                    <h2 id="titre-legende">Les cibles</h2>
+                    <ul>
+                        <li>
+                            <span class="legende-symbole" aria-hidden="true">🐹</span>
+                            <span>Taupe</span>
+                            <strong class="gain">+1</strong>
+                        </li>
+                        <li>
+                            <span class="legende-symbole" aria-hidden="true">⭐</span>
+                            <span>Bonus</span>
+                            <strong class="gain">+3</strong>
+                        </li>
+                        <li>
+                            <span class="legende-symbole" aria-hidden="true">💣</span>
+                            <span>Piège</span>
+                            <strong class="perte">−2</strong>
+                        </li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
